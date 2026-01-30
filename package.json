@@ -1,11 +1,10 @@
 {
-  "name": "command-executor",
+  "name": "@iflow-mcp/sunwood-ai-labs-command-executor",
   "version": "0.1.0",
   "description": "A Model Context Protocol server for executing pre-approved commands",
-  "private": true,
   "type": "module",
   "bin": {
-    "command-executor": "./build/index.js"
+    "iflow-mcp-sunwood-ai-labs-command-executor": "./build/index.js"
   },
   "files": [
     "build"
